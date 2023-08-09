@@ -2,6 +2,7 @@
 |--------------------|---------|
 |Líder del grupo| Alexander Benitez |
 
+### Integrantes del equipo
 
 |Nombre|Laura Cristina Fonseca Gil|
 |------|--------------------------|
